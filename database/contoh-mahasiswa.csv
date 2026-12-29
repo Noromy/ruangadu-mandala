@@ -1,0 +1,4 @@
+nim,nama,fakultas,prodi,jenjang,angkatan,semester,no_hp,email
+2021001001,Contoh Satu,Fakultas Contoh A,Program Studi Contoh 1,S1,2021,7,081200000001,satu@contoh.test
+2022001002,Contoh Dua,Fakultas Contoh A,Program Studi Contoh 2,S1,2022,5,,
+2023002003,Contoh Tiga,Fakultas Contoh B,Program Studi Contoh 3,D3,2023,3,081200000003,tiga@contoh.test

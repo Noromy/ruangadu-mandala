@@ -1,0 +1,10 @@
+
+.env
+vendor/*
+storage/bukti/*
+!storage/bukti/.gitkeep
+database/hasil-import-*.csv
+*.log
+*.phplog
+.DS_Store
+Thumbs.db
